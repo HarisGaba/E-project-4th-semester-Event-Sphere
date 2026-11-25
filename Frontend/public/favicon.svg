@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>EventSphere</title>
+  <defs>
+    <linearGradient id="surface" x1="8" y1="4" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9EF"/>
+      <stop offset="1" stop-color="#F1DECA"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="10" y1="12" x2="54" y2="51" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E6BF78"/>
+      <stop offset=".5" stop-color="#DDB16C"/>
+      <stop offset="1" stop-color="#AF783A"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#surface)"/>
+  <rect x="4" y="4" width="56" height="56" rx="16" stroke="#C49A62" stroke-opacity=".65"/>
+  <circle cx="31" cy="33" r="20" stroke="url(#gold)" stroke-width="1.5"/>
+  <path d="M20 17h23v10h-3l-3-6h-8v10h8v4h-8v11h8l4-7h3v11H20v-3h3V20h-3z" fill="#795042"/>
+  <path d="M12 40C3 48 12 54 28 47c12-5 24-15 27-23" stroke="#F1DECA" stroke-width="7" stroke-linecap="round"/>
+  <path d="M12 40C3 48 12 54 28 47c12-5 24-15 27-23" stroke="url(#gold)" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="m49 8 2.3 6.7L58 17l-6.7 2.3L49 26l-2.3-6.7L40 17l6.7-2.3z" fill="#C38A35"/>
+</svg>
